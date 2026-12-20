@@ -3,7 +3,7 @@
 import Link from 'next/link';
 import { useEffect } from 'react';
 import { ArrowLeft, ArrowRight, List } from 'lucide-react';
-import { chapters, sceneUrl } from '../../../lib/comics';
+import { chapters, imageUrl, storyTitle } from '../../../lib/comics';
 
 export default function Reader({ id }: { id: string }) {
   const index = chapters.findIndex(c => c.id === id);
@@ -18,12 +18,10 @@ export default function Reader({ id }: { id: string }) {
   </div>;
   return <main className="reader">
     <Link href="/story/" className="back"><List size={17}/> Danh sách chương</Link>
-    <h1>Chương {id} · {chapter.title}</h1>
+    <h1>{storyTitle} · Chương {id}</h1>
     {controls}
     <div className="panels">{chapter.pages.map((page, i) => <figure key={i}>
-      {/* Static artwork is served directly for GitHub Pages. */}
-      <img src={sceneUrl(page.scene)} alt={'Minh họa ' + (i + 1)} loading={i ? 'lazy' : 'eager'}/>
-      <figcaption><span>{String(i + 1).padStart(2, '0')}</span>{page.caption}</figcaption>
+      <img src={imageUrl(page)} alt={'Chương ' + id + ', trang ' + (i + 1)} loading={i ? 'lazy' : 'eager'}/>
     </figure>)}</div>
     {controls}
   </main>;

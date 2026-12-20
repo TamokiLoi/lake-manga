@@ -22,6 +22,7 @@ h3 { font-size: 21px; }
 p { color: var(--muted); }
 .hero-copy p { max-width: 420px; font-size: 17px; }
 .hero-art { background-size: cover; background-position: center; min-height: 300px; }
+.comic-art { background-position: center 25%; }
 .actions { display: flex; gap: 12px; flex-wrap: wrap; margin-top: 26px; }
 .primary, .secondary { border-radius: 10px; padding: 11px 17px; font-weight: 650; justify-content: center; }
 .primary { background: var(--accent); color: #19252a; }
@@ -52,8 +53,8 @@ small { display: block; color: var(--muted); }
 .reader h1 { font-size: clamp(28px, 5vw, 45px); letter-spacing: -1px; }
 .reader-controls { display: grid; grid-template-columns: 1fr 1fr 1fr; gap: 12px; align-items: center; margin: 20px 0; }
 .reader-controls select { width: 100%; background: var(--surface); color: var(--text); border: 1px solid var(--line); padding: 11px; border-radius: 10px; }
-.panels { display: grid; gap: 20px; }
-.panels figure { overflow: hidden; border-radius: 14px; border: 1px solid var(--line); background: var(--surface); }
+.panels { display: grid; gap: 0; }
+.panels figure { overflow: hidden; background: var(--surface); }
 .panels img { width: 100%; display: block; }
 figcaption { padding: 14px 18px; display: flex; gap: 15px; }
 figcaption span { color: var(--accent); font-size: 13px; padding-top: 3px; }
