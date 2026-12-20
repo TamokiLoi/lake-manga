@@ -1,0 +1,4 @@
+:HL["/lake-manga/_next/static/chunks/0f2adbs07tkp0.css","style"]
+2:[["children",{"s":"__PAGE__","h":160}]]
+1:[["children",{"s":"story","h":96,"c":"$Q2"}]]
+0:{"b":"QAy0HXFW94MyiRmvjxDIt","t":{"t":{"s":"","h":80,"c":"$Q1"}}}
