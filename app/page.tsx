@@ -15,7 +15,7 @@ export default function Home() {
       <div className="hero-copy">
         <div className="eyebrow"><span className="dot"/> TRUYỆN DEMO</div>
         <h1>{storyTitle}</h1>
-        <p>Truyện tranh hành động và siêu nhiên. Đọc 10 chương đầu trong thư viện Lake Manga.</p>
+        <p>Truyện tranh hành động và siêu nhiên. Đọc {chapters.length} chương đầu trong thư viện Lake Manga.</p>
         <div className="actions">
           <Link className="primary" href={'/read/' + (chapters.some(c => c.id === lastChapter) ? lastChapter : '1') + '/'}><BookOpen size={18}/> Đọc truyện</Link>
           <Link className="secondary" href="/story/">Xem các chương <ArrowRight size={16}/></Link>

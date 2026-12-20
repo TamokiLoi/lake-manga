@@ -8,7 +8,7 @@ export default function Story() {
     <section className="story-intro">
       <div className="cover large" style={{ backgroundImage: 'url("' + cover + '")' }}/>
       <div><div className="eyebrow">HÀNH ĐỘNG · SIÊU NHIÊN</div><h1>{storyTitle}</h1>
-        <p>10 chương đầu của Nhất Nhân Chi Hạ.</p>
+        <p>{chapters.length} chương đầu của Nhất Nhân Chi Hạ.</p>
         <Link className="primary" href="/read/1/"><BookOpen size={18}/> Đọc từ đầu</Link>
       </div>
     </section>
