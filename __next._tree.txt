@@ -1,3 +1,3 @@
-:HL["/lake-manga/_next/static/chunks/1zawj_m6q403q.css","style"]
+:HL["/lake-manga/_next/static/chunks/3v_29vb6g6rxk.css","style"]
 1:[["children",{"s":"__PAGE__","h":160}]]
-0:{"b":"PHHOVhyyLR5GtAUFmg7yU","t":{"t":{"s":"","h":80,"c":"$Q1"}}}
+0:{"b":"hTp09tvLfvIM6taCEddDw","t":{"t":{"s":"","h":80,"c":"$Q1"}}}
