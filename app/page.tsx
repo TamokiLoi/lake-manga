@@ -19,6 +19,7 @@ export default function Home() {
         <div className="actions">
           <Link className="primary" href={'/read/' + (chapters.some(c => c.id === lastChapter) ? lastChapter : '1') + '/'}><BookOpen size={18}/> Đọc truyện</Link>
           <Link className="secondary" href="/story/">Xem các chương <ArrowRight size={16}/></Link>
+          <Link className="secondary" href="/release-poc/">Thử ảnh từ Release</Link>
         </div>
       </div>
       <div className="hero-art comic-art" style={{ backgroundImage: 'url("' + cover + '")' }} aria-label={'Bìa ' + storyTitle} role="img"/>
