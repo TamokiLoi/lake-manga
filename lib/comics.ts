@@ -11,6 +11,15 @@ export const chapters = [...chapterData]
   }));
 
 export function imageUrl(path: string) {
+  const match = path.match(/^\/comics\/nhat-nhan-chi-ha\/chuong-(\d+)\/(\d+)\.(\w+)$/);
+  if (match) {
+    const chapter = Number(match[1]);
+    if (chapter >= 1 && chapter <= 100) {
+      const release = chapter <= 50 ? 'chapters-001-050' : 'chapters-051-100';
+      return 'https://github.com/TamokiLoi/lake-manga/releases/download/' + release +
+        '/chapter-' + match[1] + '-page-' + match[2] + '.' + match[3];
+    }
+  }
   return basePath + path;
 }
 
